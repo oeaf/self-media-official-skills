@@ -1,7 +1,7 @@
 # 微信小游戏官方 Skill（weixin-minigame-helper）
 
 > 收录日期：2026-12-11
-> 核实状态：**未安装、未验证**——仅据来源帖记录，官方文档未打开核对（见下方安全备注）。
+> 核实状态：**未安装，已核实存在**（2026-12-11 经 VS Code Marketplace 核实：发布者 WeixinMiniGame，「小游戏开发者助手」；帖中官方文档页 gamemp.weixin.qq.com 尚未打开，不写「官方文档已核」）。
 
 ## 是什么
 
@@ -12,6 +12,13 @@
 - 来源帖：@threeaus（X，2026-12-10，193 赞），开发微信小游戏的实测推荐
 - 原帖：https://x.com/threeaus/status/2131056853279015166
 - 帖中给出的官方文档：http://gamemp.weixin.qq.com/doc/minigame-helper/guide/skillhub-install.html
+
+## 真用前置（2026-12-11 核查）
+
+- 官方形态：VS Code 扩展「小游戏开发者助手」（Marketplace 发布者 WeixinMiniGame），含本地预览、真机调试/预览、从 VS Code 提交版本审核发布、出海本地化；AI 接入为官方功能（扩展内「小游戏：安装 Skill」），通用助手走 SkillHub 包 + npm CLI，CLI 需 Node.js 20+
+- 账号前置：小游戏 AppID + 小程序代码上传密钥（公众平台 开发→开发设置→小程序代码上传 下载 .key，密钥经 VS Code Secrets 加密存，不明文落盘）
+- 网络前置：本机公网 IP 需加入上传 IP 白名单
+- 登录态：扫码登录，本地加密保存，有效期 7 天
 
 ## 安全备注（重要）
 

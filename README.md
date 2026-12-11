@@ -10,4 +10,4 @@
 
 ## 目录
 
-- [2026-12-11 · 微信小游戏官方 Skill（weixin-minigame-helper）](2026-12-11-weixin-minigame-helper.md) —— 腾讯官方，Agent 代办小游戏上传与认证流程，未安装未验证
+- [2026-12-11 · 微信小游戏官方 Skill（weixin-minigame-helper）](2026-12-11-weixin-minigame-helper.md) —— 腾讯官方，Agent 代办小游戏上传与认证流程，未安装，已核实存在（Marketplace 发布者 WeixinMiniGame）
